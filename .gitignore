@@ -1,0 +1,20 @@
+# Only publish aggregate outputs, never raw data.
+*.csv
+!results/[0-1][0-9]_*.csv
+*.zip
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.log
+.env*
+*.user
+*.suo
+.vs/
+*.local.sql
+Thumbs.db
+
+/private-study/
+/docs/*questions.md
+/docs/*query_explanations.md
+/*bullets.md
